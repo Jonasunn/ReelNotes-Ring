@@ -48,3 +48,7 @@ breytist í nýrri útgáfu ReelNotes þarf að smíða viðbótina aftur með f
 
 Próf: `RING_APP=<Work>\stage\app`, afrita `test\plugin.test.mjs` í stutta möppu og keyra
 `node --test`; fyrir flipann `cargo test` í `<Work>\tab`.
+
+## Leyfi
+
+MIT, sjá `LICENSE`. `tab/vendor/parking_lot_core` er breytt eintak af safni annarra og heldur sínu leyfi (MIT eða Apache 2.0).
