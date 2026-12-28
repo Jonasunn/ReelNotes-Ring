@@ -1,0 +1,10 @@
+{
+  "id": "ring",
+  "name": "Ring",
+  "version": "0.2.0",
+  "description_is": "Tekur upp frá Ring-dyrabjöllu þegar hringt er eða hreyfing greinist og vistar á þessari tölvu, án Ring-áskriftar.",
+  "description_en": "Records from a Ring doorbell when it rings or sees motion and saves on this computer, without a Ring subscription.",
+  "api": 2,
+  "library": { "windows": "ring_plugin.dll" },
+  "tab": true
+}

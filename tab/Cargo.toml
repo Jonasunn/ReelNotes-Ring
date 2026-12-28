@@ -1,0 +1,23 @@
+[package]
+name = "ring-plugin"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+# plugin-api of the ReelNotes version this is for (build.ps1 puts it here)
+reelnotes-plugin-api = { path = "../reelnotes/plugin-api" }
+parking_lot_core = "=0.9.12"
+serde_json = "1"
+
+# ReelNotes and the plugin must share one table of waiting threads (docs/PLUGINS.md)
+[patch.crates-io]
+parking_lot_core = { path = "vendor/parking_lot_core" }
+
+[profile.release]
+opt-level = 3
+
+[workspace]

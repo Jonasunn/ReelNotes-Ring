@@ -1,0 +1,10 @@
+# Build output
+node_modules/
+target/
+*.rnplugin
+
+# Local data that must never be committed
+token.dat
+instance.json
+*.log
+*.mp4
